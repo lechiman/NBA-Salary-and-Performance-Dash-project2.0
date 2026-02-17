@@ -1,0 +1,126 @@
+export interface PlayerPerformance {
+  player_name: string;
+  season: string;
+  team: string;
+  position: string;
+  age: number;
+  games_played: number;
+  games_started: number;
+  games_started_percentage: number;
+  awards: string;
+  pg_minutes_played: number;
+  pg_points: number;
+  pg_rebounds: number;
+  pg_assists: number;
+  pg_steals: number;
+  pg_blocks: number;
+  pg_turnovers: number;
+  pg_field_goal_pct: number;
+  pg_three_point_pct: number;
+  pg_free_throw_pct: number;
+  pg_effective_fg_pct: number;
+  PER: number;
+  TS_pct: number;
+  usage_pct: number;
+  ORB_pct: number;
+  DRB_pct: number;
+  TRB_pct: number;
+  AST_pct: number;
+  STL_pct: number;
+  BLK_pct: number;
+  TOV_pct: number;
+  OWS: number;
+  DWS: number;
+  WS: number;
+  WS_per_48: number;
+  OBPM: number;
+  DBPM: number;
+  BPM: number;
+  VORP: number;
+  salary: number;
+  salary_formatted: string;
+  salary_rank: number;
+  points_per_million: number;
+  salary_per_win_share: number;
+  salary_per_vorp: number;
+  scoring_tier: string;
+  salary_tier: string;
+}
+
+export interface PlayerValue {
+  player_name: string;
+  season: string;
+  team: string;
+  position: string;
+  age: number;
+  games_played: number;
+  salary: number;
+  salary_formatted: string;
+  salary_rank: number;
+  pg_points: number;
+  pg_rebounds: number;
+  pg_assists: number;
+  pg_steals: number;
+  pg_blocks: number;
+  PER: number;
+  TS_pct: number;
+  WS: number;
+  VORP: number;
+  BPM: number;
+  points_per_million: number;
+  salary_per_win_share: number;
+  salary_per_vorp: number;
+  total_points: number;
+  total_rebounds: number;
+  total_assists: number;
+  total_steals: number;
+  total_blocks: number;
+  value_rating: string;
+}
+
+export interface TeamSalary {
+  season: string;
+  team: string;
+  roster_count: number;
+  player_salaries_sum: number;
+  avg_salary: number;
+  max_salary: number;
+  min_salary: number;
+  official_team_payroll: number;
+  payroll_difference: number;
+  avg_ppg: number;
+  avg_rpg: number;
+  avg_apg: number;
+  avg_PER: number;
+  avg_TS_pct: number;
+  total_WS: number;
+  total_VORP: number;
+  avg_BPM: number;
+  payroll_per_win_share: number;
+  payroll_per_vorp: number;
+}
+
+export interface PlayerComparison {
+  player_name: string;
+  season: string;
+  team: string;
+  age: number;
+  games_played: number;
+  salary: number;
+  pg_points: number;
+  pg_rebounds: number;
+  pg_assists: number;
+  PER: number;
+  TS_pct: number;
+  WS: number;
+  VORP: number;
+  prev_ppg: number;
+  prev_rpg: number;
+  prev_apg: number;
+  prev_PER: number;
+  prev_WS: number;
+  prev_salary: number;
+  ppg_change: number;
+  vorp_change: number;
+  salary_change: number;
+}
